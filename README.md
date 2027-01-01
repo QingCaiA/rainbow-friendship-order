@@ -1,10 +1,10 @@
-# Rainbow friendship graphs with prescribed colour counts
+# Rainbow quota thresholds for friendship graphs
 
 [中文说明](README.zh-CN.md) · [Research note](PROOF.md) · [Declaration map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Kernel transcript](verification/check.txt)
 
-Let $F_t$ consist of $t$ triangles with one shared centre and no other shared vertices. A rainbow copy uses distinct colours on **all** its edges, including across different triangles. Extra edges are allowed.
+A friendship graph $F_t$ consists of $t$ triangles sharing a centre and no other vertex. Its rainbow quota threshold has the same order as for one triangle, for every fixed $t\ge1$. A rainbow copy requires pairwise distinct colours on all its edges across all triangles. Extra edges are allowed.
 
-For each fixed integer $t\ge1$,
+The threshold satisfies
 
 $$
 g(F_t,k)=\Theta_t\left(\sqrt{\frac{k^3}{\ln k}}\right).
@@ -12,7 +12,7 @@ $$
 
 Here $g(H,k)$ is the least $N$ such that for every $n\ge N$ and every ordered vector of $k$ nonnegative counts summing to $\binom n2$, there is an edge colouring of $K_n$ with exactly those counts and no rainbow $H$. A zero count leaves the corresponding colour unused. The value is infinite if there is no such threshold.
 
-## What is proved
+## The matching lower bound
 
 [Wu and Yan, Definition 1.3, Question 1.5 and Theorem 1.9](https://arxiv.org/pdf/2309.05606v1#page=2) give the general problem and the known upper order. The triangle case and the [two-blade case](https://github.com/QingCaiA/rainbow-windmill-budgets/tree/45f0090aa2c9331c2f289942dd245c82855d8043) already have matching bounds. **The new lower bound here concerns every fixed $t\ge3$**, improving the previous $k^{4/3}$ order lower estimate for these graphs.
 
